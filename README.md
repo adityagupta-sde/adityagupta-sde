@@ -5,8 +5,6 @@
 
 - 🌱 I’m currently learning **Spring Ai, Micro Service, AWS**
 
-- 👨‍💻 All of my projects are available at [the-adityaa](the-adityaa)
-
 - 📫 How to reach me **aadigu1212@gmail.com**
 
 - ⚡ Fun fact **Fun fact: I started with frontend, but Java made me fall in love with backend. ☕**
