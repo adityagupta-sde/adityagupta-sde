@@ -5,7 +5,7 @@
 
 - 🌱 I’m currently learning **Spring Ai, Micro Service, AWS**
 
-- 📫 How to reach me **aadigu1212@gmail.com**
+- 📫 How to reach me **aditya.gupta.contact1@gmail.com**
 
 - ⚡ Fun fact **Fun fact: I started with frontend, but Java made me fall in love with backend. ☕**
 
