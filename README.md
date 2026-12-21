@@ -11,7 +11,7 @@
 - 🎓 B.Tech CSE Student | 2027
 - 💻 Focused on **Java, Spring Boot & Backend Development**
 - 🔨 Building real-world applications with authentication, concurrency, caching and payment integration.
-- 🌱 Currently learning **Microservices, Spring AI, AWS, Docker & CI/CD**
+- 💡 Passionate about **backend engineering, system design and solving complex problems**.
 - 🚀 Interested in scalable backend systems and software architecture.
 - 📫 Reach me at **aditya.gupta.contact1@gmail.com**
 
@@ -37,16 +37,26 @@
 
 ### 🚀 Featured Projects
 
-**PeakPass**
-- Event ticket booking platform built with Angular and Spring Boot.
-- Redis-based ticket reservations and concurrency handling.
-- JWT authentication and Razorpay payment integration.
+**🎟️ PeakPass | Event Ticket Booking Platform**
+- Built a full-stack event booking platform using **Angular, Spring Boot and MySQL**.
+- Implemented **JWT-based authentication** and role-based access control.
+- Integrated **Redis-based ticket reservations** with temporary holds and automatic expiration.
+- Handled concurrent booking requests to prevent ticket overselling.
+- Integrated **Razorpay payment gateway** for secure online payments.
+- Implemented idempotency handling to prevent duplicate reservation requests.
+- Used **Flyway database migrations** for structured schema management.
 
-**LoadBalancer**
-- Backend project focused on request distribution and load balancing.
+**⚖️ LoadBalancer | Backend Load Balancing System**
+- Developed a backend project focused on distributing incoming requests across multiple servers.
+- Explored load balancing strategies and request distribution mechanisms.
+- Focused on improving request handling, scalability and backend availability.
+- Worked on understanding how load balancers help manage traffic in distributed systems.
 
-**IdemGuard**
-- Backend project focused on idempotency and preventing duplicate operations.
+**🛡️ IdemGuard | Idempotency Management System**
+- Developed a backend-focused project to prevent duplicate operations in APIs.
+- Explored idempotency keys to identify repeated requests.
+- Focused on handling duplicate requests safely, especially in payment and transaction workflows.
+- Designed around reliable API execution and consistent request processing.
 
 ### 📊 GitHub Statistics
 
