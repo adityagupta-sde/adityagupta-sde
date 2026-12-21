@@ -1,25 +1,79 @@
-<h1 align="center">Hi 👋, I'm Aditya Gupta</h1>
-<h3 align="center">Turning ideas into reliable backend systems with Java ☕</h3>
+# Hi 👋, I'm Aditya Gupta
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=the-adityaa&label=Profile%20views&color=0e75b6&style=flat" alt="the-adityaa" /> </p>
+### Java Full Stack Developer | Backend Development | Spring Boot
 
-- 🌱 I’m currently learning **Spring Ai, Micro Service, AWS**
+I enjoy building backend systems, designing REST APIs, and solving real-world engineering problems with Java and Spring Boot.
 
-- 📫 How to reach me **aditya.gupta.contact1@gmail.com**
+Currently focused on strengthening my backend development skills while exploring cloud technologies and DevOps.
 
-- ⚡ Fun fact **Fun fact: I started with frontend, but Java made me fall in love with backend. ☕**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aditya-gupta-836360210" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="aditya-gupta-836360210" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/aditya-x-gupta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="aditya-x-gupta" height="30" width="40" /></a>
-</p>
+### 🚀 About Me
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+- 🎓 B.Tech CSE Student | 2027
+- 💻 Focused on **Java, Spring Boot & Backend Development**
+- 🔨 Building projects involving authentication, concurrency, caching and payment integration.
+- 🌱 Currently exploring **Microservices, Spring AI, AWS & CI/CD**
+- 🎯 Interested in building scalable and reliable applications.
+- 📫 Reach me at [**aditya.gupta.contact1@gmail.com**](mailto\:aditya.gupta.contact1@gmail.com)
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=the-adityaa&show_icons=true&locale=en&layout=compact" alt="the-adityaa" /></p>
+### 🛠️ Tech Stack
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=the-adityaa&show_icons=true&locale=en" alt="the-adityaa" /></p>
+**Languages**
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=the-adityaa&" alt="the-adityaa" /></p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" />
+\</p>
+
+**Backend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven,mysql,mongodb,redis](https://skillicons.dev/icons?i=spring,maven,mysql,mongodb,redis)" />
+\</p>
+
+**Frontend Development**
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=angular,typescript](https://skillicons.dev/icons?i=angular,typescript)" /> \</p>
+
+**Tools & DevOps**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,aws,kubernetes](https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,aws,kubernetes)" />
+\</p>
+
+### 💻 Featured Projects
+
+- **PeakPass** – Event ticket booking platform with secure authentication, Redis-based reservations, concurrency handling and Razorpay payment integration.
+- **LoadBalancer** – Backend project focused on request distribution and load balancing concepts.
+- **IdemGuard** – Backend project focused on idempotency and preventing duplicate operations.
+
+### 📊 GitHub Statistics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=the-adityaa&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=the-adityaa\&show_icons=true\&theme=github_dark\&hide_border=true)" />
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="60%" src="[https://streak-stats.demolab.com?user=the-adityaa&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=the-adityaa\&theme=github-dark-blue\&hide_border=true)" />
+\</p>
+
+### 🤝 Connect With Me
+
+\<p>
+&#x20; \<a href="[https://linkedin.com/in/aditya-gupta-836360210](https://linkedin.com/in/aditya-gupta-836360210)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
+&#x20; \</a>
+&#x20; \<a href="[https://leetcode.com/aditya-x-gupta](https://leetcode.com/aditya-x-gupta)">
+&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:aditya.gupta.contact1\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>"Building, breaking, learning, and improving one commit at a time."\</i>
+\</p>
