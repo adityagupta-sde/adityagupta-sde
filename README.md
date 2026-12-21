@@ -3,7 +3,7 @@
 <h3 align="center">Java Full Stack Developer | Building Reliable Backend Systems ☕</h3>
 
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=the-adityaa&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=adityagupta-sde&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
 </p>
 
 ### 👨‍💻 About Me
@@ -51,18 +51,18 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=the-adityaa&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=adityagupta-sde&show_icons=true&locale=en&theme=tokyonight&hide_border=true" alt="GitHub Stats"/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa&show_icons=true&locale=en&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=the-adityaa&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adityagupta-sde&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 </p>
 
-### 🤝 Connect With Me
+### 🤝 Connect With Me:
 
 <p align="left">
-<a href="https://linkedin.com/in/aditya-gupta-836360210" target="_blank">
+<a href="https://www.linkedin.com/in/aditya-gupta-sde" target="_blank">
 <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40"/>
 </a>
 <a href="https://www.leetcode.com/aditya-x-gupta" target="_blank">
