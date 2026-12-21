@@ -1,79 +1,73 @@
 # Hi 👋, I'm Aditya Gupta
 
-### Java Full Stack Developer | Backend Development | Spring Boot
+\<h3 align="center">Java Full Stack Developer | Building Reliable Backend Systems ☕\</h3>
 
-I enjoy building backend systems, designing REST APIs, and solving real-world engineering problems with Java and Spring Boot.
+\<p align="left">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=the-adityaa&label=Profile%20views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=the-adityaa\&label=Profile%20views\&color=0e75b6\&style=flat)" alt="Profile Views" />
+\</p>
 
-Currently focused on strengthening my backend development skills while exploring cloud technologies and DevOps.
-
----
-
-### 🚀 About Me
+### 👨‍💻 About Me
 
 - 🎓 B.Tech CSE Student | 2027
 - 💻 Focused on **Java, Spring Boot & Backend Development**
-- 🔨 Building projects involving authentication, concurrency, caching and payment integration.
-- 🌱 Currently exploring **Microservices, Spring AI, AWS & CI/CD**
-- 🎯 Interested in building scalable and reliable applications.
+- 🔨 Building real-world applications with authentication, concurrency, caching and payment integration.
+- 🌱 Currently learning **Microservices, Spring AI, AWS, Docker & CI/CD**
+- 🚀 Interested in scalable backend systems and software architecture.
 - 📫 Reach me at [**aditya.gupta.contact1@gmail.com**](mailto\:aditya.gupta.contact1@gmail.com)
 
-### 🛠️ Tech Stack
+### 🛠️ Languages and Tools
 
-**Languages**
-
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,html,css](https://skillicons.dev/icons?i=java,js,html,css)" />
+\<p align="left">
+&#x20; \<a href="[https://www.java.com/](https://www.java.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg)" width="40" height="40" alt="Java"/>\</a>
+&#x20; \<a href="[https://spring.io/](https://spring.io/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg)" width="40" height="40" alt="Spring Boot"/>\</a>
+&#x20; \<a href="[https://angular.dev/](https://angular.dev/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg)" width="40" height="40" alt="Angular"/>\</a>
+&#x20; \<a href="[https://www.typescriptlang.org/](https://www.typescriptlang.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg)" width="40" height="40" alt="TypeScript"/>\</a>
+&#x20; \<a href="[https://developer.mozilla.org/en-US/docs/Web/JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg)" width="40" height="40" alt="JavaScript"/>\</a>
+&#x20; \<a href="[https://www.mysql.com/](https://www.mysql.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg)" width="40" height="40" alt="MySQL"/>\</a>
+&#x20; \<a href="[https://redis.io/](https://redis.io/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg)" width="40" height="40" alt="Redis"/>\</a>
+&#x20; \<a href="[https://www.mongodb.com/](https://www.mongodb.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg)" width="40" height="40" alt="MongoDB"/>\</a>
+&#x20; \<a href="[https://www.docker.com/](https://www.docker.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg)" width="40" height="40" alt="Docker"/>\</a>
+&#x20; \<a href="[https://git-scm.com/](https://git-scm.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg)" width="40" height="40" alt="Git"/>\</a>
+&#x20; \<a href="[https://github.com/](https://github.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg)" width="40" height="40" alt="GitHub"/>\</a>
+&#x20; \<a href="[https://aws.amazon.com/](https://aws.amazon.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg)" width="40" height="40" alt="AWS"/>\</a>
+&#x20; \<a href="[https://kubernetes.io/](https://kubernetes.io/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-original.svg)" width="40" height="40" alt="Kubernetes"/>\</a>
+&#x20; \<a href="[https://www.postman.com/](https://www.postman.com/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg)" width="40" height="40" alt="Postman"/>\</a>
+&#x20; \<a href="[https://maven.apache.org/](https://maven.apache.org/)" target="\_blank">\<img src="[https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg](https://raw.githubusercontent.com/devicons/devicon/master/icons/maven/maven-original.svg)" width="40" height="40" alt="Maven"/>\</a>
 \</p>
 
-**Backend Development**
+### 🚀 Featured Projects
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=spring,maven,mysql,mongodb,redis](https://skillicons.dev/icons?i=spring,maven,mysql,mongodb,redis)" />
-\</p>
+**PeakPass**
 
-**Frontend Development**
+- Event ticket booking platform built with Angular and Spring Boot.
+- Redis-based ticket reservations and concurrency handling.
+- JWT authentication and Razorpay payment integration.
 
-\<p>   \<img src="[https://skillicons.dev/icons?i=angular,typescript](https://skillicons.dev/icons?i=angular,typescript)" /> \</p>
+**LoadBalancer**
 
-**Tools & DevOps**
+- Backend project focused on request distribution and load balancing.
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,aws,kubernetes](https://skillicons.dev/icons?i=docker,git,github,githubactions,postman,aws,kubernetes)" />
-\</p>
+**IdemGuard**
 
-### 💻 Featured Projects
-
-- **PeakPass** – Event ticket booking platform with secure authentication, Redis-based reservations, concurrency handling and Razorpay payment integration.
-- **LoadBalancer** – Backend project focused on request distribution and load balancing concepts.
-- **IdemGuard** – Backend project focused on idempotency and preventing duplicate operations.
+- Backend project focused on idempotency and preventing duplicate operations.
 
 ### 📊 GitHub Statistics
 
 \<p align="center">
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=the-adityaa&show_icons=true&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=the-adityaa\&show_icons=true\&theme=github_dark\&hide_border=true)" />
-&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa\&layout=compact\&theme=github_dark\&hide_border=true)" />
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=the-adityaa&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=the-adityaa\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true)" alt="GitHub Stats"/>
+&#x20; \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=the-adityaa\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages"/>
 \</p>
 
 \<p align="center">
-&#x20; \<img width="60%" src="[https://streak-stats.demolab.com?user=the-adityaa&theme=github-dark-blue&hide_border=true](https://streak-stats.demolab.com?user=the-adityaa\&theme=github-dark-blue\&hide_border=true)" />
+&#x20; \<img width="70%" src="[https://github-readme-streak-stats.herokuapp.com/?user=the-adityaa&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=the-adityaa\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak"/>
 \</p>
 
 ### 🤝 Connect With Me
 
-\<p>
-&#x20; \<a href="[https://linkedin.com/in/aditya-gupta-836360210](https://linkedin.com/in/aditya-gupta-836360210)">
-&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge\&logo=linkedin)" />
-&#x20; \</a>
-&#x20; \<a href="[https://leetcode.com/aditya-x-gupta](https://leetcode.com/aditya-x-gupta)">
-&#x20;   \<img src="[https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode](https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge\&logo=leetcode)" />
-&#x20; \</a>
-&#x20; \<a href="mailto\:aditya.gupta.contact1\@gmail.com">
-&#x20;   \<img src="[https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge\&logo=gmail)" />
-&#x20; \</a>
-\</p>
+\<p align="left">   \<a href="[https://linkedin.com/in/aditya-gupta-836360210](https://linkedin.com/in/aditya-gupta-836360210)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg)" height="30" width="40" alt="LinkedIn"/>   \</a>   \<a href="[https://www.leetcode.com/aditya-x-gupta](https://www.leetcode.com/aditya-x-gupta)" target="\_blank">     \<img src="[https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg](https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg)" height="30" width="40" alt="LeetCode"/>   \</a> \</p>
 
 ---
 
 \<p align="center">
-&#x20; \<i>"Building, breaking, learning, and improving one commit at a time."\</i>
+&#x20; \<i>"Building, learning and improving one commit at a time."\</i>
 \</p>
